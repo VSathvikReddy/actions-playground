@@ -1,0 +1,8 @@
+changelog:
+  categories:
+    - title: "✨ New stuff"
+      labels: [enhancement]
+    - title: "🐛 Bug fixes"
+      labels: [bug]
+    - title: "📦 Everything else"
+      labels: ["*"]
